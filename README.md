@@ -1,57 +1,59 @@
-# <div align="center">Richard Moreira</div>
 
-<h3 align="center">💻 Desenvolvedor em formação | Web Development</h3>
+<h1 align="center">RICHARD MOREIRA</h1>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Bem-vindo+ao+meu+GitHub!;Desenvolvimento+Web;HTML+%7C+CSS+%7C+JavaScript;Sempre+aprendendo+e+evoluindo." alt="Typing SVG">
-</div>
+<h3 align="center">Desenvolvedor em formação | Web Developer</h3>
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Bem-vindo+ao+meu+GitHub!;HTML+%7C+CSS+%7C+JavaScript;Transformando+ideias+em+c%C3%B3digo;Sempre+aprendendo+e+evoluindo." alt="Apresentação">
+</p>
+
+<p align="center">
   <a href="https://github.com/richardmoreira20081987-boop">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
-  <img src="https://img.shields.io/badge/Developer-In%20Progress-00D9FF?style=for-the-badge">
-  <img src="https://komarev.com/ghpvc/?username=richardmoreira20081987-boop&style=for-the-badge&color=blue&label=PROFILE+VIEWS">
-</div>
+  <img src="https://img.shields.io/badge/Status-Em%20evolu%C3%A7%C3%A3o-00D9FF?style=for-the-badge">
+</p>
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 SOBRE MIM
 
 Olá! Sou **Richard Moreira**, estudante de programação e desenvolvedor em formação.
 
-Meu foco é aprender, construir projetos e transformar ideias em soluções digitais através da tecnologia.
+Tenho interesse em tecnologia, desenvolvimento web e criação de soluções digitais.
 
-- 🚀 Estudando desenvolvimento web.
-- 💻 Desenvolvendo projetos pessoais.
-- 🎯 Evoluindo minhas habilidades em programação.
-- 🧠 Explorando novas possibilidades na tecnologia.
-- 📚 Aprendendo constantemente através da prática.
+Atualmente, estou focado em desenvolver minhas habilidades, construir projetos práticos e evoluir constantemente como programador.
 
----
-
-## ⚡ Tech Stack
-
-**Linguagens e desenvolvimento**
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js" />
-</div>
-
-**Ferramentas e ambiente de desenvolvimento**
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs" />
-</div>
+- 💻 Estudando desenvolvimento web.
+- 🚀 Criando projetos pessoais.
+- 🧠 Aprendendo novas tecnologias.
+- 🎯 Buscando me tornar um desenvolvedor profissional.
+- 📚 Evoluindo um projeto de cada vez.
 
 ---
 
-## 🚀 Projetos em destaque
+## ⚡ TECNOLOGIAS
+
+### Front-end
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML CSS JavaScript">
+</p>
+
+### Ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git GitHub VS Code">
+</p>
+
+---
+
+## 🚀 PROJETOS
 
 <div align="center">
 
 <a href="https://github.com/richardmoreira20081987-boop/gamezone-site">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=richardmoreira20081987-boop&repo=gamezone-site&theme=tokyonight&hide_border=true">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=richardmoreira20081987-boop&repo=gamezone-site&theme=tokyonight&hide_border=true" width="450" alt="Projeto Gamezone">
 </a>
 
 </div>
@@ -62,38 +64,36 @@ Projeto desenvolvido durante meus estudos no DevClub, com foco na criação de u
 
 **Tecnologias:** HTML5 e CSS3.
 
-[Visualizar repositório →](https://github.com/richardmoreira20081987-boop/gamezone-site)
-
-### 🤖 Richard Moreira AI Sales
-
-Projeto pessoal de CRM com inteligência artificial, desenvolvido para auxiliar na prospecção de empresas e no atendimento comercial.
-
-**Status:** Em desenvolvimento.
+<p>
+  <a href="https://github.com/richardmoreira20081987-boop/gamezone-site">
+    <img src="https://img.shields.io/badge/VER%20PROJETO-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 ESTATÍSTICAS DO GITHUB
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=richardmoreira20081987-boop&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Linguagens mais utilizadas">
+</p>
+
+---
+
+## 🌐 CONECTE-SE COMIGO
+
+<p align="left">
+  <a href="https://github.com/richardmoreira20081987-boop">
+    <img src="https://img.shields.io/badge/GitHub-Visite%20meu%20perfil-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
+
+---
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=richardmoreira20081987-boop&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github">
+### "A evolução começa quando você decide não parar de aprender."
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=richardmoreira20081987-boop&layout=compact&theme=tokyonight&hide_border=true">
-
-<br>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=richardmoreira20081987-boop&theme=tokyonight&hide_border=true">
+**Obrigado por visitar meu perfil!** 👋
 
 </div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=richardmoreira20081987-boop&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%">
-</div>
-
----
-
-## 📈
